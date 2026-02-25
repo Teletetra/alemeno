@@ -1,0 +1,120 @@
+# ==============================
+# PYTHON
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.manifest
+*.spec
+
+# ==============================
+# VIRTUAL ENV
+# ==============================
+venv/
+env/
+ENV/
+.venv/
+
+# ==============================
+# DJANGO
+# ==============================
+*.log
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+*.mo
+*.pot
+local_settings.py
+
+# ==============================
+# ENVIRONMENT VARIABLES
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# POSTGRES
+# ==============================
+postgres_data/
+
+# ==============================
+# CELERY
+# ==============================
+celerybeat-schedule
+celerybeat.pid
+
+# ==============================
+# DOCKER
+# ==============================
+*.tar
+*.gz
+docker-compose.override.yml
+
+# ==============================
+# TESTING / COVERAGE
+# ==============================
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+
+# ==============================
+# IDE - VS CODE
+# ==============================
+.vscode/
+.history/
+
+# ==============================
+# IDE - PYCHARM
+# ==============================
+.idea/
+*.iml
+
+# ==============================
+# MAC
+# ==============================
+.DS_Store
+
+# ==============================
+# WINDOWS
+# ==============================
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# DATA FILES (Optional)
+# ==============================
+*.xlsx
+*.csv
+*.json
+*.db
+
+# Uncomment if you want to ignore uploaded data
+# data/
+
+# ==============================
+# MISC
+# ==============================
+*.swp
+*.swo
